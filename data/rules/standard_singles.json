@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "standard_singles",
+      "displayName": "Standard Singles",
+      "matchType": "standard_singles",
+      "participants": {
+        "teams": 2,
+        "wrestlersPerTeam": 1
+      },
+      "winByPinfall": true,
+      "winBySubmission": true,
+      "winByCountOut": true,
+      "ropeBreaks": true,
+      "disqualifications": true,
+      "timeLimitSeconds": 1200,
+      "ringOutCount": 20,
+      "refereeStrictness": 65,
+      "allowDirtyTactics": false,
+      "allowWeapons": false,
+      "futureHooks": ["no_dq", "ironman", "submission_only", "tournament", "tag_team"]
+    }
+  ]
+}

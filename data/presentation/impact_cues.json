@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "impactCues": [
+    { "id": "light_hit", "displayName": "Light Hit", "screenShakeIntensity": 0.12, "screenShakeFrames": 8, "impactRingScale": 0.8, "floatingText": "Hit", "floatingTextPriority": 30, "hitStopFrames": 0, "audioCueId": "strike_light" },
+    { "id": "medium_hit", "displayName": "Medium Hit", "screenShakeIntensity": 0.2, "screenShakeFrames": 10, "impactRingScale": 1.0, "floatingText": "Impact", "floatingTextPriority": 45, "hitStopFrames": 1, "audioCueId": "strike_medium" },
+    { "id": "heavy_slam", "displayName": "Heavy Slam", "screenShakeIntensity": 0.35, "screenShakeFrames": 14, "impactRingScale": 1.35, "floatingText": "Slam", "floatingTextPriority": 60, "hitStopFrames": 2, "audioCueId": "slam_heavy" },
+    { "id": "finisher_impact", "displayName": "Finisher Impact", "screenShakeIntensity": 0.55, "screenShakeFrames": 18, "impactRingScale": 1.7, "floatingText": "Finish!", "floatingTextPriority": 90, "hitStopFrames": 3, "audioCueId": "slam_finisher" },
+    { "id": "submission_lock", "displayName": "Submission Lock", "screenShakeIntensity": 0.08, "screenShakeFrames": 8, "impactRingScale": 0.9, "floatingText": "Pressure", "floatingTextPriority": 55, "hitStopFrames": 0, "audioCueId": "submission_struggle" },
+    { "id": "rope_break", "displayName": "Rope Break", "screenShakeIntensity": 0.1, "screenShakeFrames": 8, "impactRingScale": 1.0, "floatingText": "Rope Break", "floatingTextPriority": 82, "hitStopFrames": 0, "audioCueId": "referee_break" },
+    { "id": "near_fall", "displayName": "Near Fall", "screenShakeIntensity": 0.22, "screenShakeFrames": 12, "impactRingScale": 1.25, "floatingText": "Near Fall!", "floatingTextPriority": 88, "hitStopFrames": 1, "audioCueId": "crowd_near_fall" },
+    { "id": "match_finish", "displayName": "Match Finish", "screenShakeIntensity": 0.45, "screenShakeFrames": 18, "impactRingScale": 1.6, "floatingText": "Match Over", "floatingTextPriority": 100, "hitStopFrames": 2, "audioCueId": "bell_finish" }
+  ]
+}

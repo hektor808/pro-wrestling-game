@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "contentPacks": [
+    {
+      "id": "ringcraft_base",
+      "displayName": "Ringcraft Legends Base Content",
+      "version": "0.1.0",
+      "schemaVersion": 1,
+      "author": "Ringcraft Legends Team",
+      "description": "Original fictional base roster, moves, arena, standard rules, and placeholder presentation bindings.",
+      "contentType": "base",
+      "dependencies": [],
+      "loadOrder": 0,
+      "files": {
+        "wrestlers": ["data/wrestlers/base_roster.json"],
+        "moves": ["data/moves/base_moves.json"],
+        "arenas": ["data/arenas/base_arenas.json"],
+        "rules": ["data/rules/standard_singles.json"],
+        "presentationBindings": ["data/presentation/move_presentation_bindings.json"],
+        "posePresets": ["data/presentation/pose_presets.json"],
+        "impactCues": ["data/presentation/impact_cues.json"]
+      }
+    }
+  ]
+}

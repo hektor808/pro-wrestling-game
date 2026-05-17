@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "posePresets": [
+    { "id": "idle", "scale": 1.0, "offset": { "x": 0, "y": 0 }, "rotationDegrees": 0, "tintHint": "normal", "label": "Idle", "durationFrames": 30, "priority": 1, "fallbackPoseId": "" },
+    { "id": "walk", "scale": 1.0, "offset": { "x": 0, "y": 0 }, "rotationDegrees": 0, "tintHint": "motion", "label": "Walk", "durationFrames": 16, "priority": 2, "fallbackPoseId": "idle" },
+    { "id": "run", "scale": 1.04, "offset": { "x": 2, "y": 0 }, "rotationDegrees": 0, "tintHint": "motion", "label": "Run", "durationFrames": 12, "priority": 2, "fallbackPoseId": "walk" },
+    { "id": "strike_startup", "scale": 1.04, "offset": { "x": -2, "y": 0 }, "rotationDegrees": -4, "tintHint": "intent", "label": "Strike Ready", "durationFrames": 8, "priority": 5, "fallbackPoseId": "idle" },
+    { "id": "strike_impact", "scale": 1.12, "offset": { "x": 4, "y": -2 }, "rotationDegrees": 5, "tintHint": "impact", "label": "Strike Impact", "durationFrames": 8, "priority": 8, "fallbackPoseId": "strike_startup" },
+    { "id": "grapple_start", "scale": 1.05, "offset": { "x": 1, "y": 0 }, "rotationDegrees": 0, "tintHint": "intent", "label": "Lockup", "durationFrames": 12, "priority": 5, "fallbackPoseId": "idle" },
+    { "id": "grapple_advantage", "scale": 1.08, "offset": { "x": 3, "y": -1 }, "rotationDegrees": 0, "tintHint": "advantage", "label": "Advantage", "durationFrames": 16, "priority": 6, "fallbackPoseId": "grapple_start" },
+    { "id": "move_startup", "scale": 1.06, "offset": { "x": -2, "y": 0 }, "rotationDegrees": -3, "tintHint": "intent", "label": "Wind-up", "durationFrames": 12, "priority": 6, "fallbackPoseId": "grapple_advantage" },
+    { "id": "move_execution", "scale": 1.08, "offset": { "x": 2, "y": -1 }, "rotationDegrees": 0, "tintHint": "engaged", "label": "Execution", "durationFrames": 18, "priority": 7, "fallbackPoseId": "move_startup" },
+    { "id": "move_impact", "scale": 1.16, "offset": { "x": 4, "y": -3 }, "rotationDegrees": 4, "tintHint": "impact", "label": "Impact", "durationFrames": 10, "priority": 9, "fallbackPoseId": "move_execution" },
+    { "id": "move_recovery", "scale": 0.98, "offset": { "x": -1, "y": 2 }, "rotationDegrees": 0, "tintHint": "recovery", "label": "Recovery", "durationFrames": 18, "priority": 4, "fallbackPoseId": "idle" },
+    { "id": "sell_light", "scale": 0.92, "offset": { "x": -3, "y": 3 }, "rotationDegrees": -8, "tintHint": "hurt", "label": "Sell", "durationFrames": 18, "priority": 6, "fallbackPoseId": "idle" },
+    { "id": "sell_heavy", "scale": 0.86, "offset": { "x": -5, "y": 5 }, "rotationDegrees": -14, "tintHint": "hurt", "label": "Heavy Sell", "durationFrames": 30, "priority": 7, "fallbackPoseId": "sell_light" },
+    { "id": "grounded", "scale": 0.78, "offset": { "x": 0, "y": 8 }, "rotationDegrees": 0, "tintHint": "grounded", "label": "Grounded", "durationFrames": 40, "priority": 6, "fallbackPoseId": "sell_heavy" },
+    { "id": "pinning", "scale": 0.9, "offset": { "x": 0, "y": 5 }, "rotationDegrees": 0, "tintHint": "pin", "label": "Cover", "durationFrames": 40, "priority": 8, "fallbackPoseId": "grounded" },
+    { "id": "pinned", "scale": 0.76, "offset": { "x": 0, "y": 10 }, "rotationDegrees": 0, "tintHint": "pin", "label": "Pinned", "durationFrames": 40, "priority": 8, "fallbackPoseId": "grounded" },
+    { "id": "submission_apply", "scale": 0.94, "offset": { "x": 1, "y": 4 }, "rotationDegrees": 0, "tintHint": "submission", "label": "Hold", "durationFrames": 42, "priority": 8, "fallbackPoseId": "grounded" },
+    { "id": "submission_trapped", "scale": 0.75, "offset": { "x": -2, "y": 9 }, "rotationDegrees": -6, "tintHint": "submission", "label": "Trapped", "durationFrames": 42, "priority": 8, "fallbackPoseId": "grounded" },
+    { "id": "taunt", "scale": 1.08, "offset": { "x": 0, "y": -3 }, "rotationDegrees": 0, "tintHint": "showmanship", "label": "Taunt", "durationFrames": 34, "priority": 5, "fallbackPoseId": "idle" },
+    { "id": "stunned", "scale": 0.88, "offset": { "x": -4, "y": 4 }, "rotationDegrees": -10, "tintHint": "hurt", "label": "Stunned", "durationFrames": 36, "priority": 7, "fallbackPoseId": "sell_heavy" },
+    { "id": "victory", "scale": 1.12, "offset": { "x": 0, "y": -5 }, "rotationDegrees": 0, "tintHint": "victory", "label": "Victory", "durationFrames": 60, "priority": 9, "fallbackPoseId": "taunt" },
+    { "id": "defeated", "scale": 0.72, "offset": { "x": 0, "y": 11 }, "rotationDegrees": 0, "tintHint": "hurt", "label": "Defeated", "durationFrames": 60, "priority": 9, "fallbackPoseId": "grounded" }
+  ]
+}

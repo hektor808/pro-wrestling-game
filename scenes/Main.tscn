@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cn8opf0rjnd2r"]
+
+[ext_resource type="Script" path="res://src/Presentation/Bootstrap.gd" id="1_lak7p"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_lak7p")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="StatusLabel" type="Label" parent="CanvasLayer"]
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 640.0
+offset_bottom = 260.0
+theme_override_colors/font_color = Color(0.08, 0.1, 0.12, 1)
+theme_override_font_sizes/font_size = 18
+text = "Ringcraft Legends loading..."

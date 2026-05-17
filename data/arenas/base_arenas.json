@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "arenas": [
+    {
+      "id": "foundry_hall",
+      "displayName": "Foundry Hall",
+      "locationFiction": "A renovated rail workshop turned independent fight venue.",
+      "ring": {
+        "width": 100,
+        "depth": 70,
+        "ropeBreakMargin": 8,
+        "cornerMargin": 12,
+        "apronMargin": 6,
+        "outsideMargin": 18
+      },
+      "presentation": {
+        "matColor": "#d8dee5",
+        "ropeColor": "#2f5d7c",
+        "cornerPadColor": "#a53d3d",
+        "crowdProfile": "intimate_hot",
+        "cameraProfile": "balanced_sim"
+      }
+    }
+  ]
+}

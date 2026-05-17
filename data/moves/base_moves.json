@@ -1,0 +1,1397 @@
+{
+  "schemaVersion": 1,
+  "moves": [
+	{
+	  "id": "snap_hip_toss",
+	  "displayName": "Snap Hip Toss",
+	  "category": "grapple_weak_front",
+	  "tags": ["throw", "starter", "technical"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "grapple_advantage",
+	  "defenderStartState": "lockup_contest",
+	  "weightClassCompatibility": ["light", "middle", "heavy"],
+	  "styleAffinity": ["technician", "allRounder"],
+	  "combat": {
+		"baseDamage": 5,
+		"bodyPartDamage": { "torso": 3, "leftLeg": 1, "rightLeg": 1 },
+		"staminaCost": 7,
+		"momentumGain": 6,
+		"spiritEffect": 1,
+		"crowdHeatGain": 2,
+		"pinSetupChance": 0.03,
+		"submissionSetupChance": 0.02,
+		"knockdownTime": 0.75,
+		"selfRisk": 0.05,
+		"reversalDifficulty": 24,
+		"executionDifficulty": 18
+	  },
+	  "timing": {
+		"startupFrames": 8,
+		"activeFrames": 12,
+		"impactFrame": 18,
+		"recoveryFrames": 18,
+		"cancelWindows": [],
+		"reversalWindows": [{ "startFrame": 7, "endFrame": 13, "difficulty": 24 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/snap_hip_toss_attacker",
+		"defenderAnimation": "grapple/snap_hip_toss_defender",
+		"fallbackAnimation": "grapple/basic_throw",
+		"impactEffect": "impact_light_slam",
+		"soundCue": "slam_light"
+	  },
+	  "requirements": {
+		"minMomentum": 0,
+		"minStamina": 12,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["early", "mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 48,
+		"aiPreferredByStyles": ["technician", "allRounder"],
+		"aiAvoidWhenTired": false,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": false,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 12
+	  }
+	},
+	{
+	  "id": "wristlock_turn",
+	  "displayName": "Wristlock Turn",
+	  "category": "grapple_weak_front",
+	  "tags": ["control", "arm", "technical"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "grapple_advantage",
+	  "defenderStartState": "lockup_contest",
+	  "weightClassCompatibility": ["light", "middle", "heavy", "super_heavy"],
+	  "styleAffinity": ["technician", "shooter"],
+	  "combat": {
+		"baseDamage": 3,
+		"bodyPartDamage": { "leftArm": 2, "rightArm": 3 },
+		"staminaCost": 5,
+		"momentumGain": 5,
+		"spiritEffect": 0,
+		"crowdHeatGain": 1,
+		"pinSetupChance": 0.01,
+		"submissionSetupChance": 0.08,
+		"knockdownTime": 0,
+		"selfRisk": 0.02,
+		"reversalDifficulty": 20,
+		"executionDifficulty": 16
+	  },
+	  "timing": {
+		"startupFrames": 6,
+		"activeFrames": 14,
+		"impactFrame": 14,
+		"recoveryFrames": 14,
+		"cancelWindows": [{ "startFrame": 20, "endFrame": 24, "to": "chain_grapple" }],
+		"reversalWindows": [{ "startFrame": 5, "endFrame": 12, "difficulty": 20 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/wristlock_turn_attacker",
+		"defenderAnimation": "grapple/wristlock_turn_defender",
+		"fallbackAnimation": "grapple/basic_control",
+		"impactEffect": "impact_control",
+		"soundCue": "grapple_shift"
+	  },
+	  "requirements": {
+		"minMomentum": 0,
+		"minStamina": 10,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["early", "mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 46,
+		"aiPreferredByStyles": ["technician", "shooter"],
+		"aiAvoidWhenTired": false,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": true,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 8
+	  }
+	},
+	{
+	  "id": "short_arm_smash",
+	  "displayName": "Short Arm Smash",
+	  "category": "grapple_weak_front",
+	  "tags": ["strike", "arm_control", "brawler"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "grapple_advantage",
+	  "defenderStartState": "lockup_contest",
+	  "weightClassCompatibility": ["light", "middle", "heavy", "super_heavy"],
+	  "styleAffinity": ["brawler", "striker", "powerhouse"],
+	  "combat": {
+		"baseDamage": 6,
+		"bodyPartDamage": { "head": 3, "torso": 2 },
+		"staminaCost": 8,
+		"momentumGain": 6,
+		"spiritEffect": 1,
+		"crowdHeatGain": 2,
+		"pinSetupChance": 0.02,
+		"submissionSetupChance": 0,
+		"knockdownTime": 0.25,
+		"selfRisk": 0.06,
+		"reversalDifficulty": 22,
+		"executionDifficulty": 18
+	  },
+	  "timing": {
+		"startupFrames": 7,
+		"activeFrames": 8,
+		"impactFrame": 13,
+		"recoveryFrames": 16,
+		"cancelWindows": [],
+		"reversalWindows": [{ "startFrame": 4, "endFrame": 9, "difficulty": 22 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/short_arm_smash_attacker",
+		"defenderAnimation": "grapple/short_arm_smash_defender",
+		"fallbackAnimation": "strike/close_smash",
+		"impactEffect": "impact_light_strike",
+		"soundCue": "strike_medium"
+	  },
+	  "requirements": {
+		"minMomentum": 0,
+		"minStamina": 12,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["early", "mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 45,
+		"aiPreferredByStyles": ["brawler", "striker"],
+		"aiAvoidWhenTired": false,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": false,
+		"aiUseNearRopes": true,
+		"aiRiskLevel": 14
+	  }
+	},
+	{
+	  "id": "knee_pick_trip",
+	  "displayName": "Knee Pick Trip",
+	  "category": "grapple_weak_front",
+	  "tags": ["leg", "takedown", "mat"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "grapple_advantage",
+	  "defenderStartState": "lockup_contest",
+	  "weightClassCompatibility": ["light", "middle", "heavy"],
+	  "styleAffinity": ["shooter", "technician", "trickster"],
+	  "combat": {
+		"baseDamage": 4,
+		"bodyPartDamage": { "leftLeg": 3, "rightLeg": 3 },
+		"staminaCost": 6,
+		"momentumGain": 5,
+		"spiritEffect": 0,
+		"crowdHeatGain": 1,
+		"pinSetupChance": 0.04,
+		"submissionSetupChance": 0.05,
+		"knockdownTime": 0.6,
+		"selfRisk": 0.04,
+		"reversalDifficulty": 21,
+		"executionDifficulty": 17
+	  },
+	  "timing": {
+		"startupFrames": 6,
+		"activeFrames": 10,
+		"impactFrame": 15,
+		"recoveryFrames": 15,
+		"cancelWindows": [],
+		"reversalWindows": [{ "startFrame": 5, "endFrame": 11, "difficulty": 21 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/knee_pick_trip_attacker",
+		"defenderAnimation": "grapple/knee_pick_trip_defender",
+		"fallbackAnimation": "grapple/basic_trip",
+		"impactEffect": "impact_mat",
+		"soundCue": "mat_bump_light"
+	  },
+	  "requirements": {
+		"minMomentum": 0,
+		"minStamina": 10,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["early", "mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 44,
+		"aiPreferredByStyles": ["shooter", "technician"],
+		"aiAvoidWhenTired": false,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": true,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 10
+	  }
+	},
+	{
+	  "id": "shoulder_lever_throw",
+	  "displayName": "Shoulder Lever Throw",
+	  "category": "grapple_weak_front",
+	  "tags": ["throw", "shoulder", "power"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "grapple_advantage",
+	  "defenderStartState": "lockup_contest",
+	  "weightClassCompatibility": ["middle", "heavy", "super_heavy"],
+	  "styleAffinity": ["powerhouse", "allRounder"],
+	  "combat": {
+		"baseDamage": 7,
+		"bodyPartDamage": { "torso": 4, "rightArm": 1 },
+		"staminaCost": 10,
+		"momentumGain": 7,
+		"spiritEffect": 1,
+		"crowdHeatGain": 2,
+		"pinSetupChance": 0.04,
+		"submissionSetupChance": 0,
+		"knockdownTime": 0.9,
+		"selfRisk": 0.08,
+		"reversalDifficulty": 26,
+		"executionDifficulty": 22
+	  },
+	  "timing": {
+		"startupFrames": 10,
+		"activeFrames": 10,
+		"impactFrame": 19,
+		"recoveryFrames": 18,
+		"cancelWindows": [],
+		"reversalWindows": [{ "startFrame": 8, "endFrame": 14, "difficulty": 26 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/shoulder_lever_throw_attacker",
+		"defenderAnimation": "grapple/shoulder_lever_throw_defender",
+		"fallbackAnimation": "grapple/basic_throw",
+		"impactEffect": "impact_light_slam",
+		"soundCue": "slam_light"
+	  },
+	  "requirements": {
+		"minMomentum": 0,
+		"minStamina": 14,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["early", "mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 43,
+		"aiPreferredByStyles": ["powerhouse"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": false,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 18
+	  }
+	},
+	{
+	  "id": "front_float_cradle",
+	  "displayName": "Front Float Cradle",
+	  "category": "grapple_weak_front",
+	  "tags": ["pin", "counter", "technical"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "grapple_advantage",
+	  "defenderStartState": "lockup_contest",
+	  "weightClassCompatibility": ["light", "middle", "heavy"],
+	  "styleAffinity": ["technician", "trickster", "underdog"],
+	  "combat": {
+		"baseDamage": 2,
+		"bodyPartDamage": { "torso": 1 },
+		"staminaCost": 5,
+		"momentumGain": 5,
+		"spiritEffect": 2,
+		"crowdHeatGain": 3,
+		"pinSetupChance": 0.12,
+		"submissionSetupChance": 0,
+		"knockdownTime": 0.4,
+		"selfRisk": 0.05,
+		"reversalDifficulty": 23,
+		"executionDifficulty": 19
+	  },
+	  "timing": {
+		"startupFrames": 5,
+		"activeFrames": 12,
+		"impactFrame": 14,
+		"recoveryFrames": 16,
+		"cancelWindows": [{ "startFrame": 15, "endFrame": 22, "to": "pin_attempt" }],
+		"reversalWindows": [{ "startFrame": 4, "endFrame": 10, "difficulty": 23 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/front_float_cradle_attacker",
+		"defenderAnimation": "grapple/front_float_cradle_defender",
+		"fallbackAnimation": "grapple/basic_cradle",
+		"impactEffect": "impact_mat",
+		"soundCue": "mat_shift"
+	  },
+	  "requirements": {
+		"minMomentum": 0,
+		"minStamina": 10,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["early", "mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 42,
+		"aiPreferredByStyles": ["trickster", "underdog"],
+		"aiAvoidWhenTired": false,
+		"aiUseAsComeback": true,
+		"aiUseAsFinishSetup": false,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 15
+	  }
+	},
+	{
+	  "id": "atlas_drop",
+	  "displayName": "Atlas Drop",
+	  "category": "grapple_medium_front",
+	  "tags": ["slam", "power", "torso"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "move_selection_window",
+	  "defenderStartState": "grapple_advantage_lost",
+	  "weightClassCompatibility": ["middle", "heavy", "super_heavy"],
+	  "styleAffinity": ["powerhouse", "allRounder"],
+	  "combat": {
+		"baseDamage": 12,
+		"bodyPartDamage": { "torso": 8, "head": 2 },
+		"staminaCost": 16,
+		"momentumGain": 12,
+		"spiritEffect": 2,
+		"crowdHeatGain": 5,
+		"pinSetupChance": 0.12,
+		"submissionSetupChance": 0,
+		"knockdownTime": 1.4,
+		"selfRisk": 0.12,
+		"reversalDifficulty": 38,
+		"executionDifficulty": 32
+	  },
+	  "timing": {
+		"startupFrames": 13,
+		"activeFrames": 14,
+		"impactFrame": 26,
+		"recoveryFrames": 24,
+		"cancelWindows": [],
+		"reversalWindows": [{ "startFrame": 9, "endFrame": 18, "difficulty": 38 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/atlas_drop_attacker",
+		"defenderAnimation": "grapple/atlas_drop_defender",
+		"fallbackAnimation": "grapple/basic_slam",
+		"impactEffect": "impact_medium_slam",
+		"soundCue": "slam_medium"
+	  },
+	  "requirements": {
+		"minMomentum": 8,
+		"minStamina": 24,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["early", "mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 58,
+		"aiPreferredByStyles": ["powerhouse"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": true,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 28
+	  }
+	},
+	{
+	  "id": "solar_plexus_knee",
+	  "displayName": "Solar Plexus Knee",
+	  "category": "grapple_medium_front",
+	  "tags": ["strike", "torso", "wear_down"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "move_selection_window",
+	  "defenderStartState": "grapple_advantage_lost",
+	  "weightClassCompatibility": ["light", "middle", "heavy", "super_heavy"],
+	  "styleAffinity": ["striker", "brawler", "trickster"],
+	  "combat": {
+		"baseDamage": 10,
+		"bodyPartDamage": { "torso": 9 },
+		"staminaCost": 12,
+		"momentumGain": 10,
+		"spiritEffect": 1,
+		"crowdHeatGain": 4,
+		"pinSetupChance": 0.08,
+		"submissionSetupChance": 0.03,
+		"knockdownTime": 0.7,
+		"selfRisk": 0.1,
+		"reversalDifficulty": 34,
+		"executionDifficulty": 27
+	  },
+	  "timing": {
+		"startupFrames": 10,
+		"activeFrames": 7,
+		"impactFrame": 16,
+		"recoveryFrames": 20,
+		"cancelWindows": [],
+		"reversalWindows": [{ "startFrame": 7, "endFrame": 12, "difficulty": 34 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/solar_plexus_knee_attacker",
+		"defenderAnimation": "grapple/solar_plexus_knee_defender",
+		"fallbackAnimation": "strike/knee_body",
+		"impactEffect": "impact_medium_strike",
+		"soundCue": "strike_medium"
+	  },
+	  "requirements": {
+		"minMomentum": 4,
+		"minStamina": 18,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west", "corner_nw", "corner_ne", "corner_sw", "corner_se"],
+		"allowedMatchStage": ["early", "mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 55,
+		"aiPreferredByStyles": ["striker", "brawler"],
+		"aiAvoidWhenTired": false,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": true,
+		"aiUseNearRopes": true,
+		"aiRiskLevel": 22
+	  }
+	},
+	{
+	  "id": "bridge_roll_press",
+	  "displayName": "Bridge Roll Press",
+	  "category": "grapple_medium_front",
+	  "tags": ["pin", "technical", "bridge"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "move_selection_window",
+	  "defenderStartState": "grapple_advantage_lost",
+	  "weightClassCompatibility": ["light", "middle", "heavy"],
+	  "styleAffinity": ["technician", "allRounder", "underdog"],
+	  "combat": {
+		"baseDamage": 7,
+		"bodyPartDamage": { "torso": 3, "head": 2 },
+		"staminaCost": 11,
+		"momentumGain": 11,
+		"spiritEffect": 3,
+		"crowdHeatGain": 5,
+		"pinSetupChance": 0.22,
+		"submissionSetupChance": 0,
+		"knockdownTime": 0.8,
+		"selfRisk": 0.1,
+		"reversalDifficulty": 36,
+		"executionDifficulty": 31
+	  },
+	  "timing": {
+		"startupFrames": 9,
+		"activeFrames": 16,
+		"impactFrame": 22,
+		"recoveryFrames": 22,
+		"cancelWindows": [{ "startFrame": 23, "endFrame": 32, "to": "pin_attempt" }],
+		"reversalWindows": [{ "startFrame": 8, "endFrame": 16, "difficulty": 36 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/bridge_roll_press_attacker",
+		"defenderAnimation": "grapple/bridge_roll_press_defender",
+		"fallbackAnimation": "grapple/basic_cradle",
+		"impactEffect": "impact_mat",
+		"soundCue": "mat_bump_light"
+	  },
+	  "requirements": {
+		"minMomentum": 10,
+		"minStamina": 18,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 54,
+		"aiPreferredByStyles": ["technician", "underdog"],
+		"aiAvoidWhenTired": false,
+		"aiUseAsComeback": true,
+		"aiUseAsFinishSetup": false,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 24
+	  }
+	},
+	{
+	  "id": "iron_gate_slam",
+	  "displayName": "Iron Gate Slam",
+	  "category": "grapple_medium_front",
+	  "tags": ["slam", "power", "impact"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "move_selection_window",
+	  "defenderStartState": "grapple_advantage_lost",
+	  "weightClassCompatibility": ["middle", "heavy", "super_heavy"],
+	  "styleAffinity": ["powerhouse", "brawler"],
+	  "combat": {
+		"baseDamage": 14,
+		"bodyPartDamage": { "torso": 7, "head": 3 },
+		"staminaCost": 18,
+		"momentumGain": 13,
+		"spiritEffect": 2,
+		"crowdHeatGain": 6,
+		"pinSetupChance": 0.14,
+		"submissionSetupChance": 0,
+		"knockdownTime": 1.6,
+		"selfRisk": 0.14,
+		"reversalDifficulty": 40,
+		"executionDifficulty": 34
+	  },
+	  "timing": {
+		"startupFrames": 15,
+		"activeFrames": 12,
+		"impactFrame": 28,
+		"recoveryFrames": 26,
+		"cancelWindows": [],
+		"reversalWindows": [{ "startFrame": 10, "endFrame": 18, "difficulty": 40 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/iron_gate_slam_attacker",
+		"defenderAnimation": "grapple/iron_gate_slam_defender",
+		"fallbackAnimation": "grapple/basic_slam",
+		"impactEffect": "impact_medium_slam",
+		"soundCue": "slam_medium"
+	  },
+	  "requirements": {
+		"minMomentum": 12,
+		"minStamina": 25,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 60,
+		"aiPreferredByStyles": ["powerhouse", "brawler"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": true,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 32
+	  }
+	},
+	{
+	  "id": "rolling_neck_crank",
+	  "displayName": "Rolling Neck Crank",
+	  "category": "grapple_medium_front",
+	  "tags": ["submission_setup", "head", "technical"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "move_selection_window",
+	  "defenderStartState": "grapple_advantage_lost",
+	  "weightClassCompatibility": ["light", "middle", "heavy"],
+	  "styleAffinity": ["technician", "shooter"],
+	  "combat": {
+		"baseDamage": 9,
+		"bodyPartDamage": { "head": 7, "torso": 2 },
+		"staminaCost": 13,
+		"momentumGain": 11,
+		"spiritEffect": 1,
+		"crowdHeatGain": 4,
+		"pinSetupChance": 0.06,
+		"submissionSetupChance": 0.16,
+		"knockdownTime": 1,
+		"selfRisk": 0.11,
+		"reversalDifficulty": 37,
+		"executionDifficulty": 32
+	  },
+	  "timing": {
+		"startupFrames": 11,
+		"activeFrames": 14,
+		"impactFrame": 23,
+		"recoveryFrames": 21,
+		"cancelWindows": [{ "startFrame": 24, "endFrame": 32, "to": "submission_attempt" }],
+		"reversalWindows": [{ "startFrame": 8, "endFrame": 17, "difficulty": 37 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/rolling_neck_crank_attacker",
+		"defenderAnimation": "grapple/rolling_neck_crank_defender",
+		"fallbackAnimation": "grapple/basic_control",
+		"impactEffect": "impact_control",
+		"soundCue": "submission_shift"
+	  },
+	  "requirements": {
+		"minMomentum": 8,
+		"minStamina": 19,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["mid", "late"],
+		"requiredSkillTags": ["submission_setup"]
+	  },
+	  "ai": {
+		"aiUtilityBase": 57,
+		"aiPreferredByStyles": ["technician", "shooter"],
+		"aiAvoidWhenTired": false,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": true,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 26
+	  }
+	},
+	{
+	  "id": "runway_body_press",
+	  "displayName": "Runway Body Press",
+	  "category": "grapple_medium_front",
+	  "tags": ["aerial", "impact", "risk"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "move_selection_window",
+	  "defenderStartState": "grapple_advantage_lost",
+	  "weightClassCompatibility": ["light", "middle"],
+	  "styleAffinity": ["highFlyer", "underdog"],
+	  "combat": {
+		"baseDamage": 11,
+		"bodyPartDamage": { "torso": 6, "head": 2 },
+		"staminaCost": 17,
+		"momentumGain": 14,
+		"spiritEffect": 2,
+		"crowdHeatGain": 7,
+		"pinSetupChance": 0.15,
+		"submissionSetupChance": 0,
+		"knockdownTime": 1.2,
+		"selfRisk": 0.2,
+		"reversalDifficulty": 42,
+		"executionDifficulty": 38
+	  },
+	  "timing": {
+		"startupFrames": 16,
+		"activeFrames": 10,
+		"impactFrame": 29,
+		"recoveryFrames": 28,
+		"cancelWindows": [],
+		"reversalWindows": [{ "startFrame": 11, "endFrame": 20, "difficulty": 42 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/runway_body_press_attacker",
+		"defenderAnimation": "grapple/runway_body_press_defender",
+		"fallbackAnimation": "aerial/basic_press",
+		"impactEffect": "impact_medium_slam",
+		"soundCue": "slam_medium"
+	  },
+	  "requirements": {
+		"minMomentum": 14,
+		"minStamina": 28,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west", "corner_nw", "corner_ne", "corner_sw", "corner_se"],
+		"allowedMatchStage": ["mid", "late"],
+		"requiredSkillTags": ["aerial"]
+	  },
+	  "ai": {
+		"aiUtilityBase": 56,
+		"aiPreferredByStyles": ["highFlyer", "underdog"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": true,
+		"aiUseAsFinishSetup": false,
+		"aiUseNearRopes": true,
+		"aiRiskLevel": 40
+	  }
+	},
+	{
+	  "id": "citadel_spine_drop",
+	  "displayName": "Citadel Spine Drop",
+	  "category": "grapple_strong_front",
+	  "tags": ["slam", "strong", "torso"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "move_selection_window",
+	  "defenderStartState": "grapple_advantage_lost",
+	  "weightClassCompatibility": ["middle", "heavy", "super_heavy"],
+	  "styleAffinity": ["powerhouse", "allRounder"],
+	  "combat": {
+		"baseDamage": 20,
+		"bodyPartDamage": { "torso": 12, "head": 4 },
+		"staminaCost": 28,
+		"momentumGain": 18,
+		"spiritEffect": 3,
+		"crowdHeatGain": 9,
+		"pinSetupChance": 0.24,
+		"submissionSetupChance": 0,
+		"knockdownTime": 2,
+		"selfRisk": 0.18,
+		"reversalDifficulty": 54,
+		"executionDifficulty": 48
+	  },
+	  "timing": {
+		"startupFrames": 20,
+		"activeFrames": 13,
+		"impactFrame": 35,
+		"recoveryFrames": 34,
+		"cancelWindows": [{ "startFrame": 36, "endFrame": 48, "to": "pin_attempt" }],
+		"reversalWindows": [{ "startFrame": 12, "endFrame": 22, "difficulty": 54 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/citadel_spine_drop_attacker",
+		"defenderAnimation": "grapple/citadel_spine_drop_defender",
+		"fallbackAnimation": "grapple/heavy_slam",
+		"impactEffect": "impact_heavy_slam",
+		"soundCue": "slam_heavy"
+	  },
+	  "requirements": {
+		"minMomentum": 28,
+		"minStamina": 38,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["mid", "late"],
+		"requiredSkillTags": ["strong_grapple"]
+	  },
+	  "ai": {
+		"aiUtilityBase": 72,
+		"aiPreferredByStyles": ["powerhouse", "allRounder"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": true,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 48
+	  }
+	},
+	{
+	  "id": "anchor_hook_suplex",
+	  "displayName": "Anchor Hook Suplex",
+	  "category": "grapple_strong_front",
+	  "tags": ["throw", "technical", "strong"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "move_selection_window",
+	  "defenderStartState": "grapple_advantage_lost",
+	  "weightClassCompatibility": ["middle", "heavy"],
+	  "styleAffinity": ["technician", "shooter", "allRounder"],
+	  "combat": {
+		"baseDamage": 18,
+		"bodyPartDamage": { "torso": 8, "head": 6 },
+		"staminaCost": 26,
+		"momentumGain": 17,
+		"spiritEffect": 3,
+		"crowdHeatGain": 8,
+		"pinSetupChance": 0.2,
+		"submissionSetupChance": 0.06,
+		"knockdownTime": 1.8,
+		"selfRisk": 0.16,
+		"reversalDifficulty": 52,
+		"executionDifficulty": 46
+	  },
+	  "timing": {
+		"startupFrames": 18,
+		"activeFrames": 14,
+		"impactFrame": 33,
+		"recoveryFrames": 32,
+		"cancelWindows": [{ "startFrame": 34, "endFrame": 44, "to": "pin_attempt" }],
+		"reversalWindows": [{ "startFrame": 11, "endFrame": 21, "difficulty": 52 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/anchor_hook_suplex_attacker",
+		"defenderAnimation": "grapple/anchor_hook_suplex_defender",
+		"fallbackAnimation": "grapple/heavy_throw",
+		"impactEffect": "impact_heavy_slam",
+		"soundCue": "slam_heavy"
+	  },
+	  "requirements": {
+		"minMomentum": 26,
+		"minStamina": 35,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["mid", "late"],
+		"requiredSkillTags": ["strong_grapple"]
+	  },
+	  "ai": {
+		"aiUtilityBase": 70,
+		"aiPreferredByStyles": ["technician", "shooter", "allRounder"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": true,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 44
+	  }
+	},
+	{
+	  "id": "northstar_driver",
+	  "displayName": "Northstar Driver",
+	  "category": "grapple_strong_front",
+	  "tags": ["driver", "strong", "head"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "move_selection_window",
+	  "defenderStartState": "grapple_advantage_lost",
+	  "weightClassCompatibility": ["light", "middle", "heavy"],
+	  "styleAffinity": ["allRounder", "technician", "highFlyer"],
+	  "combat": {
+		"baseDamage": 19,
+		"bodyPartDamage": { "head": 10, "torso": 6 },
+		"staminaCost": 27,
+		"momentumGain": 18,
+		"spiritEffect": 4,
+		"crowdHeatGain": 9,
+		"pinSetupChance": 0.26,
+		"submissionSetupChance": 0,
+		"knockdownTime": 2,
+		"selfRisk": 0.18,
+		"reversalDifficulty": 55,
+		"executionDifficulty": 50
+	  },
+	  "timing": {
+		"startupFrames": 21,
+		"activeFrames": 12,
+		"impactFrame": 36,
+		"recoveryFrames": 35,
+		"cancelWindows": [{ "startFrame": 37, "endFrame": 48, "to": "pin_attempt" }],
+		"reversalWindows": [{ "startFrame": 13, "endFrame": 24, "difficulty": 55 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/northstar_driver_attacker",
+		"defenderAnimation": "grapple/northstar_driver_defender",
+		"fallbackAnimation": "grapple/heavy_driver",
+		"impactEffect": "impact_heavy_slam",
+		"soundCue": "slam_heavy"
+	  },
+	  "requirements": {
+		"minMomentum": 30,
+		"minStamina": 38,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["mid", "late"],
+		"requiredSkillTags": ["strong_grapple"]
+	  },
+	  "ai": {
+		"aiUtilityBase": 74,
+		"aiPreferredByStyles": ["allRounder", "technician"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": true,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 50
+	  }
+	},
+	{
+	  "id": "breaker_sweep_combo",
+	  "displayName": "Breaker Sweep Combo",
+	  "category": "grapple_strong_front",
+	  "tags": ["leg", "combo", "strong"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "move_selection_window",
+	  "defenderStartState": "grapple_advantage_lost",
+	  "weightClassCompatibility": ["light", "middle", "heavy"],
+	  "styleAffinity": ["striker", "brawler", "trickster"],
+	  "combat": {
+		"baseDamage": 17,
+		"bodyPartDamage": { "leftLeg": 8, "rightLeg": 8, "torso": 3 },
+		"staminaCost": 25,
+		"momentumGain": 17,
+		"spiritEffect": 3,
+		"crowdHeatGain": 8,
+		"pinSetupChance": 0.18,
+		"submissionSetupChance": 0.12,
+		"knockdownTime": 1.7,
+		"selfRisk": 0.17,
+		"reversalDifficulty": 50,
+		"executionDifficulty": 45
+	  },
+	  "timing": {
+		"startupFrames": 17,
+		"activeFrames": 16,
+		"impactFrame": 34,
+		"recoveryFrames": 31,
+		"cancelWindows": [{ "startFrame": 35, "endFrame": 44, "to": "submission_attempt" }],
+		"reversalWindows": [{ "startFrame": 10, "endFrame": 21, "difficulty": 50 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "grapple/breaker_sweep_combo_attacker",
+		"defenderAnimation": "grapple/breaker_sweep_combo_defender",
+		"fallbackAnimation": "grapple/heavy_trip",
+		"impactEffect": "impact_heavy_mat",
+		"soundCue": "slam_heavy"
+	  },
+	  "requirements": {
+		"minMomentum": 24,
+		"minStamina": 34,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["mid", "late"],
+		"requiredSkillTags": ["strong_grapple"]
+	  },
+	  "ai": {
+		"aiUtilityBase": 68,
+		"aiPreferredByStyles": ["striker", "brawler", "trickster"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": true,
+		"aiUseAsFinishSetup": false,
+		"aiUseNearRopes": true,
+		"aiRiskLevel": 45
+	  }
+	},
+	{
+	  "id": "jab_feint_palm",
+	  "displayName": "Jab Feint Palm",
+	  "category": "strike_light",
+	  "tags": ["strike", "light", "setup"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "neutral",
+	  "defenderStartState": "neutral",
+	  "weightClassCompatibility": ["light", "middle", "heavy", "super_heavy"],
+	  "styleAffinity": ["striker", "technician", "trickster"],
+	  "combat": {
+		"baseDamage": 3,
+		"bodyPartDamage": { "head": 2 },
+		"staminaCost": 4,
+		"momentumGain": 3,
+		"spiritEffect": 0,
+		"crowdHeatGain": 1,
+		"pinSetupChance": 0,
+		"submissionSetupChance": 0,
+		"knockdownTime": 0,
+		"selfRisk": 0.04,
+		"reversalDifficulty": 18,
+		"executionDifficulty": 12
+	  },
+	  "timing": {
+		"startupFrames": 4,
+		"activeFrames": 4,
+		"impactFrame": 7,
+		"recoveryFrames": 10,
+		"cancelWindows": [{ "startFrame": 8, "endFrame": 11, "to": "strike_light" }],
+		"reversalWindows": [{ "startFrame": 3, "endFrame": 6, "difficulty": 18 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "strike/jab_feint_palm_attacker",
+		"defenderAnimation": "strike/jab_feint_palm_defender",
+		"fallbackAnimation": "strike/light_palm",
+		"impactEffect": "impact_light_strike",
+		"soundCue": "strike_light"
+	  },
+	  "requirements": {
+		"minMomentum": 0,
+		"minStamina": 5,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west", "corner_nw", "corner_ne", "corner_sw", "corner_se"],
+		"allowedMatchStage": ["early", "mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 38,
+		"aiPreferredByStyles": ["striker", "trickster"],
+		"aiAvoidWhenTired": false,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": false,
+		"aiUseNearRopes": true,
+		"aiRiskLevel": 8
+	  }
+	},
+	{
+	  "id": "low_line_kick",
+	  "displayName": "Low Line Kick",
+	  "category": "strike_light",
+	  "tags": ["strike", "leg", "wear_down"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "neutral",
+	  "defenderStartState": "neutral",
+	  "weightClassCompatibility": ["light", "middle", "heavy", "super_heavy"],
+	  "styleAffinity": ["striker", "shooter", "trickster"],
+	  "combat": {
+		"baseDamage": 4,
+		"bodyPartDamage": { "leftLeg": 2, "rightLeg": 2 },
+		"staminaCost": 5,
+		"momentumGain": 4,
+		"spiritEffect": 0,
+		"crowdHeatGain": 1,
+		"pinSetupChance": 0,
+		"submissionSetupChance": 0.04,
+		"knockdownTime": 0.1,
+		"selfRisk": 0.05,
+		"reversalDifficulty": 20,
+		"executionDifficulty": 15
+	  },
+	  "timing": {
+		"startupFrames": 6,
+		"activeFrames": 5,
+		"impactFrame": 10,
+		"recoveryFrames": 12,
+		"cancelWindows": [],
+		"reversalWindows": [{ "startFrame": 4, "endFrame": 8, "difficulty": 20 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "strike/low_line_kick_attacker",
+		"defenderAnimation": "strike/low_line_kick_defender",
+		"fallbackAnimation": "strike/low_kick",
+		"impactEffect": "impact_light_strike",
+		"soundCue": "strike_light"
+	  },
+	  "requirements": {
+		"minMomentum": 0,
+		"minStamina": 8,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west", "corner_nw", "corner_ne", "corner_sw", "corner_se"],
+		"allowedMatchStage": ["early", "mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 40,
+		"aiPreferredByStyles": ["striker", "shooter"],
+		"aiAvoidWhenTired": false,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": true,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 10
+	  }
+	},
+	{
+	  "id": "spinning_elbow_cut",
+	  "displayName": "Spinning Elbow Cut",
+	  "category": "strike_heavy",
+	  "tags": ["strike", "head", "heavy"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "neutral",
+	  "defenderStartState": "neutral",
+	  "weightClassCompatibility": ["light", "middle", "heavy"],
+	  "styleAffinity": ["striker", "brawler", "highFlyer"],
+	  "combat": {
+		"baseDamage": 9,
+		"bodyPartDamage": { "head": 6, "torso": 1 },
+		"staminaCost": 12,
+		"momentumGain": 9,
+		"spiritEffect": 1,
+		"crowdHeatGain": 4,
+		"pinSetupChance": 0.08,
+		"submissionSetupChance": 0,
+		"knockdownTime": 0.5,
+		"selfRisk": 0.13,
+		"reversalDifficulty": 34,
+		"executionDifficulty": 30
+	  },
+	  "timing": {
+		"startupFrames": 11,
+		"activeFrames": 6,
+		"impactFrame": 17,
+		"recoveryFrames": 21,
+		"cancelWindows": [],
+		"reversalWindows": [{ "startFrame": 7, "endFrame": 13, "difficulty": 34 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "strike/spinning_elbow_cut_attacker",
+		"defenderAnimation": "strike/spinning_elbow_cut_defender",
+		"fallbackAnimation": "strike/heavy_elbow",
+		"impactEffect": "impact_medium_strike",
+		"soundCue": "strike_heavy"
+	  },
+	  "requirements": {
+		"minMomentum": 6,
+		"minStamina": 18,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west", "corner_nw", "corner_ne", "corner_sw", "corner_se"],
+		"allowedMatchStage": ["early", "mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 50,
+		"aiPreferredByStyles": ["striker", "brawler"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": true,
+		"aiUseAsFinishSetup": false,
+		"aiUseNearRopes": true,
+		"aiRiskLevel": 28
+	  }
+	},
+	{
+	  "id": "corner_rush_lariat",
+	  "displayName": "Corner Rush Lariat",
+	  "category": "strike_heavy",
+	  "tags": ["strike", "corner", "impact"],
+	  "requiredPosition": "corner_front",
+	  "targetPosition": "cornered",
+	  "attackerStartState": "approach",
+	  "defenderStartState": "cornered",
+	  "weightClassCompatibility": ["middle", "heavy", "super_heavy"],
+	  "styleAffinity": ["brawler", "powerhouse"],
+	  "combat": {
+		"baseDamage": 12,
+		"bodyPartDamage": { "head": 5, "torso": 5 },
+		"staminaCost": 16,
+		"momentumGain": 12,
+		"spiritEffect": 2,
+		"crowdHeatGain": 6,
+		"pinSetupChance": 0.1,
+		"submissionSetupChance": 0,
+		"knockdownTime": 1.1,
+		"selfRisk": 0.16,
+		"reversalDifficulty": 40,
+		"executionDifficulty": 36
+	  },
+	  "timing": {
+		"startupFrames": 16,
+		"activeFrames": 7,
+		"impactFrame": 24,
+		"recoveryFrames": 27,
+		"cancelWindows": [],
+		"reversalWindows": [{ "startFrame": 10, "endFrame": 18, "difficulty": 40 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "strike/corner_rush_lariat_attacker",
+		"defenderAnimation": "strike/corner_rush_lariat_defender",
+		"fallbackAnimation": "strike/corner_charge",
+		"impactEffect": "impact_corner",
+		"soundCue": "strike_heavy"
+	  },
+	  "requirements": {
+		"minMomentum": 12,
+		"minStamina": 24,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["corner_nw", "corner_ne", "corner_sw", "corner_se"],
+		"allowedMatchStage": ["mid", "late"],
+		"requiredSkillTags": []
+	  },
+	  "ai": {
+		"aiUtilityBase": 53,
+		"aiPreferredByStyles": ["brawler", "powerhouse"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": true,
+		"aiUseNearRopes": true,
+		"aiRiskLevel": 35
+	  }
+	},
+	{
+	  "id": "spiral_clutch",
+	  "displayName": "Spiral Clutch",
+	  "category": "submission",
+	  "tags": ["submission", "torso", "technical"],
+	  "requiredPosition": "ground_front",
+	  "targetPosition": "grounded",
+	  "attackerStartState": "submission_attempt",
+	  "defenderStartState": "grounded",
+	  "weightClassCompatibility": ["light", "middle", "heavy"],
+	  "styleAffinity": ["technician", "shooter"],
+	  "combat": {
+		"baseDamage": 8,
+		"bodyPartDamage": { "torso": 6, "leftArm": 2, "rightArm": 2 },
+		"staminaCost": 18,
+		"momentumGain": 10,
+		"spiritEffect": -2,
+		"crowdHeatGain": 7,
+		"pinSetupChance": 0,
+		"submissionSetupChance": 0.35,
+		"knockdownTime": 0,
+		"selfRisk": 0.12,
+		"reversalDifficulty": 46,
+		"executionDifficulty": 40
+	  },
+	  "timing": {
+		"startupFrames": 14,
+		"activeFrames": 60,
+		"impactFrame": 20,
+		"recoveryFrames": 20,
+		"cancelWindows": [{ "startFrame": 40, "endFrame": 68, "to": "release_hold" }],
+		"reversalWindows": [{ "startFrame": 10, "endFrame": 20, "difficulty": 46 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "submission/spiral_clutch_attacker",
+		"defenderAnimation": "submission/spiral_clutch_defender",
+		"fallbackAnimation": "submission/basic_clutch",
+		"impactEffect": "hold_pressure",
+		"soundCue": "submission_struggle"
+	  },
+	  "requirements": {
+		"minMomentum": 18,
+		"minStamina": 28,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["mid", "late"],
+		"requiredSkillTags": ["submission"]
+	  },
+	  "ai": {
+		"aiUtilityBase": 64,
+		"aiPreferredByStyles": ["technician", "shooter"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": false,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 38
+	  }
+	},
+	{
+	  "id": "lantern_lock",
+	  "displayName": "Lantern Lock",
+	  "category": "submission",
+	  "tags": ["submission", "leg", "pressure"],
+	  "requiredPosition": "ground_legs",
+	  "targetPosition": "grounded",
+	  "attackerStartState": "submission_attempt",
+	  "defenderStartState": "grounded",
+	  "weightClassCompatibility": ["light", "middle", "heavy", "super_heavy"],
+	  "styleAffinity": ["shooter", "technician", "trickster"],
+	  "combat": {
+		"baseDamage": 7,
+		"bodyPartDamage": { "leftLeg": 5, "rightLeg": 5 },
+		"staminaCost": 17,
+		"momentumGain": 9,
+		"spiritEffect": -2,
+		"crowdHeatGain": 6,
+		"pinSetupChance": 0,
+		"submissionSetupChance": 0.32,
+		"knockdownTime": 0,
+		"selfRisk": 0.11,
+		"reversalDifficulty": 44,
+		"executionDifficulty": 39
+	  },
+	  "timing": {
+		"startupFrames": 13,
+		"activeFrames": 58,
+		"impactFrame": 19,
+		"recoveryFrames": 19,
+		"cancelWindows": [{ "startFrame": 38, "endFrame": 66, "to": "release_hold" }],
+		"reversalWindows": [{ "startFrame": 9, "endFrame": 19, "difficulty": 44 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "submission/lantern_lock_attacker",
+		"defenderAnimation": "submission/lantern_lock_defender",
+		"fallbackAnimation": "submission/basic_leg_lock",
+		"impactEffect": "hold_pressure",
+		"soundCue": "submission_struggle"
+	  },
+	  "requirements": {
+		"minMomentum": 16,
+		"minStamina": 26,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["mid", "late"],
+		"requiredSkillTags": ["submission"]
+	  },
+	  "ai": {
+		"aiUtilityBase": 62,
+		"aiPreferredByStyles": ["shooter", "technician"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": false,
+		"aiUseAsFinishSetup": false,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 36
+	  }
+	},
+	{
+	  "id": "iron_bridge_driver",
+	  "displayName": "Iron Bridge Driver",
+	  "category": "finisher",
+	  "tags": ["finisher", "driver", "head"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "finisher_ready",
+	  "defenderStartState": "vulnerable_standing",
+	  "weightClassCompatibility": ["middle", "heavy"],
+	  "styleAffinity": ["allRounder", "powerhouse", "technician"],
+	  "combat": {
+		"baseDamage": 30,
+		"bodyPartDamage": { "head": 16, "torso": 10 },
+		"staminaCost": 36,
+		"momentumGain": 24,
+		"spiritEffect": 6,
+		"crowdHeatGain": 16,
+		"pinSetupChance": 0.45,
+		"submissionSetupChance": 0,
+		"knockdownTime": 3,
+		"selfRisk": 0.22,
+		"reversalDifficulty": 66,
+		"executionDifficulty": 62
+	  },
+	  "timing": {
+		"startupFrames": 26,
+		"activeFrames": 16,
+		"impactFrame": 44,
+		"recoveryFrames": 42,
+		"cancelWindows": [{ "startFrame": 45, "endFrame": 60, "to": "pin_attempt" }],
+		"reversalWindows": [{ "startFrame": 15, "endFrame": 29, "difficulty": 66 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "finisher/iron_bridge_driver_attacker",
+		"defenderAnimation": "finisher/iron_bridge_driver_defender",
+		"fallbackAnimation": "grapple/heavy_driver",
+		"impactEffect": "impact_finisher",
+		"soundCue": "slam_finisher"
+	  },
+	  "requirements": {
+		"minMomentum": 72,
+		"minStamina": 40,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west"],
+		"allowedMatchStage": ["late"],
+		"requiredSkillTags": ["finisher"]
+	  },
+	  "ai": {
+		"aiUtilityBase": 94,
+		"aiPreferredByStyles": ["allRounder", "powerhouse", "technician"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": true,
+		"aiUseAsFinishSetup": false,
+		"aiUseNearRopes": false,
+		"aiRiskLevel": 60
+	  }
+	},
+	{
+	  "id": "horizon_breaker",
+	  "displayName": "Horizon Breaker",
+	  "category": "finisher",
+	  "tags": ["finisher", "strike", "comeback"],
+	  "requiredPosition": "standing_front",
+	  "targetPosition": "standing",
+	  "attackerStartState": "finisher_ready",
+	  "defenderStartState": "vulnerable_standing",
+	  "weightClassCompatibility": ["light", "middle", "heavy"],
+	  "styleAffinity": ["highFlyer", "striker", "underdog"],
+	  "combat": {
+		"baseDamage": 28,
+		"bodyPartDamage": { "head": 14, "torso": 8 },
+		"staminaCost": 34,
+		"momentumGain": 25,
+		"spiritEffect": 7,
+		"crowdHeatGain": 18,
+		"pinSetupChance": 0.42,
+		"submissionSetupChance": 0,
+		"knockdownTime": 2.8,
+		"selfRisk": 0.26,
+		"reversalDifficulty": 68,
+		"executionDifficulty": 64
+	  },
+	  "timing": {
+		"startupFrames": 24,
+		"activeFrames": 10,
+		"impactFrame": 38,
+		"recoveryFrames": 44,
+		"cancelWindows": [{ "startFrame": 39, "endFrame": 55, "to": "pin_attempt" }],
+		"reversalWindows": [{ "startFrame": 14, "endFrame": 27, "difficulty": 68 }]
+	  },
+	  "animation": {
+		"attackerAnimation": "finisher/horizon_breaker_attacker",
+		"defenderAnimation": "finisher/horizon_breaker_defender",
+		"fallbackAnimation": "strike/heavy_finish",
+		"impactEffect": "impact_finisher",
+		"soundCue": "strike_finisher"
+	  },
+	  "requirements": {
+		"minMomentum": 70,
+		"minStamina": 38,
+		"minHealthTarget": 0,
+		"allowedRingZones": ["center", "ropes_north", "ropes_south", "ropes_east", "ropes_west", "corner_nw", "corner_ne", "corner_sw", "corner_se"],
+		"allowedMatchStage": ["late"],
+		"requiredSkillTags": ["finisher"]
+	  },
+	  "ai": {
+		"aiUtilityBase": 93,
+		"aiPreferredByStyles": ["highFlyer", "striker", "underdog"],
+		"aiAvoidWhenTired": true,
+		"aiUseAsComeback": true,
+		"aiUseAsFinishSetup": false,
+		"aiUseNearRopes": true,
+		"aiRiskLevel": 64
+	  }
+	}
+  ]
+}
